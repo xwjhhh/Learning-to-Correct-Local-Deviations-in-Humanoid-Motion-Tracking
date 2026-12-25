@@ -1,0 +1,190 @@
+{
+  "last_event": "2026-12-24T19:21:21+08:00",
+  "original_count": 12,
+  "staged": [
+    {
+      "task_id": "sensitivity_eps_015_s1",
+      "kind": "sensitivity_train_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "variant": "RISK_MEAN",
+      "run_name": "SENS_EPS_015",
+      "seed": 1,
+      "iterations": 3500,
+      "train_extra": [
+        "--risk_epsilon",
+        "0.15"
+      ],
+      "description": "epsilon=0.15 m，单因素筛查"
+    },
+    {
+      "task_id": "robust_SENS_EPS_015_s1_dynamics",
+      "kind": "robustness_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "checkpoint": "<SERVER_ROOT>/icml35_followup_v1/robustness_checkpoints/SENS_EPS_015_s1.pt",
+      "mode": "dynamics",
+      "repeats": 4,
+      "seed": 20261224,
+      "description": "域随机化复评，固定四次重复"
+    },
+    {
+      "task_id": "robust_SENS_EPS_015_s1_sensing_delay",
+      "kind": "robustness_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "checkpoint": "<SERVER_ROOT>/icml35_followup_v1/robustness_checkpoints/SENS_EPS_015_s1.pt",
+      "mode": "sensing_delay",
+      "delay_hold_prob": 0.25,
+      "repeats": 4,
+      "seed": 20261224,
+      "description": "观测噪声加固定 0.25 延迟保持概率"
+    },
+    {
+      "task_id": "robust_SENS_EPS_015_s1_all",
+      "kind": "robustness_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "checkpoint": "<SERVER_ROOT>/icml35_followup_v1/robustness_checkpoints/SENS_EPS_015_s1.pt",
+      "mode": "all",
+      "repeats": 4,
+      "seed": 20261224,
+      "description": "域随机化与观测扰动同时开启"
+    },
+    {
+      "task_id": "robust_SENS_EPS_015_s1_push",
+      "kind": "robustness_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "checkpoint": "<SERVER_ROOT>/icml35_followup_v1/robustness_checkpoints/SENS_EPS_015_s1.pt",
+      "mode": "push",
+      "push_interval_s": 2,
+      "push_velocity": [
+        0.4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repeats": 4,
+      "seed": 20261224,
+      "description": "固定 2 秒间隔、根部 x 方向 0.4 m/s 半幅外力推动"
+    },
+    {
+      "task_id": "sensitivity_eps_010_s1",
+      "kind": "sensitivity_train_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "variant": "RISK_MEAN",
+      "run_name": "SENS_EPS_010",
+      "seed": 1,
+      "iterations": 3500,
+      "train_extra": [
+        "--risk_epsilon",
+        "0.10"
+      ],
+      "description": "epsilon=0.10 m，单因素筛查"
+    },
+    {
+      "task_id": "sensitivity_eps_020_s1",
+      "kind": "sensitivity_train_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "variant": "RISK_MEAN",
+      "run_name": "SENS_EPS_020",
+      "seed": 1,
+      "iterations": 3500,
+      "train_extra": [
+        "--risk_epsilon",
+        "0.20"
+      ],
+      "description": "epsilon=0.20 m，单因素筛查"
+    },
+    {
+      "task_id": "sensitivity_tau_0125_s1",
+      "kind": "sensitivity_train_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "variant": "RISK_MEAN",
+      "run_name": "SENS_TAU_0125",
+      "seed": 1,
+      "iterations": 3500,
+      "train_extra": [
+        "--risk_tau",
+        "0.0125"
+      ],
+      "description": "tau=0.0125 m，单因素筛查"
+    },
+    {
+      "task_id": "sensitivity_tau_025_s1",
+      "kind": "sensitivity_train_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "variant": "RISK_MEAN",
+      "run_name": "SENS_TAU_025",
+      "seed": 1,
+      "iterations": 3500,
+      "train_extra": [
+        "--risk_tau",
+        "0.025"
+      ],
+      "description": "tau=0.025 m，单因素筛查"
+    },
+    {
+      "task_id": "sensitivity_tau_050_s1",
+      "kind": "sensitivity_train_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "variant": "RISK_MEAN",
+      "run_name": "SENS_TAU_050",
+      "seed": 1,
+      "iterations": 3500,
+      "train_extra": [
+        "--risk_tau",
+        "0.050"
+      ],
+      "description": "tau=0.050 m，单因素筛查"
+    },
+    {
+      "task_id": "sensitivity_eta_070_s1",
+      "kind": "sensitivity_train_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "variant": "RISK_MEAN",
+      "run_name": "SENS_ETA_070",
+      "seed": 1,
+      "iterations": 3500,
+      "train_extra": [
+        "--risk_eta",
+        "0.70"
+      ],
+      "description": "eta=0.70 m^-1，单因素筛查"
+    },
+    {
+      "task_id": "sensitivity_eta_140_s1",
+      "kind": "sensitivity_train_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "variant": "RISK_MEAN",
+      "run_name": "SENS_ETA_140",
+      "seed": 1,
+      "iterations": 3500,
+      "train_extra": [
+        "--risk_eta",
+        "1.40"
+      ],
+      "description": "eta=1.40 m^-1，单因素筛查"
+    },
+    {
+      "task_id": "sensitivity_eta_280_s1",
+      "kind": "sensitivity_train_eval",
+      "root": "<SERVER_ROOT>/icml35_followup_v1",
+      "variant": "RISK_MEAN",
+      "run_name": "SENS_ETA_280",
+      "seed": 1,
+      "iterations": 3500,
+      "train_extra": [
+        "--risk_eta",
+        "2.80"
+      ],
+      "description": "eta=2.80 m^-1，单因素筛查"
+    }
+  ],
+  "sources": {
+    "activate_supplemental.sh": "eae8f3ebfbf6cc79cbcf427b2966aebf9e8405112689929bf25a06555b5ba43f",
+    "queue_worker.py": "29b3d5c760d8868eb22f03c19bca532981bb0713f7f225188162f3f333409bd9",
+    "start_worker.sh": "aa37b692abdcbd57fbaa31de122708e6cbf62f203b9469ef74481dfff4eb5fa8",
+    "status.jsonl": "bbb6054965bafe020f41d3e645445a9c9aecd4c8d4ee9561c6afd394d214590e",
+    "supplement_tasks.jsonl": "161d83b561a8e3f1144cce57ff7ec924718f0415e5e255929ac435fa86d06a95",
+    "tasks.jsonl": "50837c6986ae0b02d5c80a1667878164717c4820cb09bf278a4868db5d858b15"
+  }
+}

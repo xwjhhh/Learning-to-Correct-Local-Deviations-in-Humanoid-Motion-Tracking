@@ -1,0 +1,19 @@
+# 默认示例只列旧权重复评。每行一个任务 ID，可按需增删或重新排序。
+# 运行 python -B run.py --queue queue.txt 只预览。在 Linux 明确加 --execute 才启动。
+# 启动时读取一次。若修改了此文件，下一次启动时会读入新任务，跳过已核验项。
+TERM25_B00_s2
+TERM25_B00_s3
+RISK_MEAN_s1
+RISK_MEAN_s2
+RISK_MEAN_s3
+RISK_UNIFORM_s1
+# 待补训练示例
+# RISK_UNIFORM_s3
+# POS2X_B00_s1
+# POS2X_B00_s2
+# POS2X_B00_s3
+# 单组件零样本与基准鲁棒性示例
+# ZERO_RISK_MLP_s1
+# ZERO_LS02_s1
+# ROB_B00_s1_clean
+# ROB_B00_s1_push
