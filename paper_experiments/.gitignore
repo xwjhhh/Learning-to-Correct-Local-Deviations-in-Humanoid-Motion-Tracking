@@ -1,0 +1,16 @@
+/data/
+/baselines/ndm-gym/
+/baselines/upstream/xm/assets/
+/baselines/upstream/xm/data/
+*.csv
+*.log
+*.safetensors
+*.ckpt
+*.onnx
+*.zip
+*.tar
+*.gz
+*.pdf
+*.png
+*.gif
+*.mp4

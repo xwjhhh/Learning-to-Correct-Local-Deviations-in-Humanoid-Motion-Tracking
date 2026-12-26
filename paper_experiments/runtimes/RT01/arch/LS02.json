@@ -1,0 +1,7 @@
+{
+ "kind": "replacement",
+ "actor": "LS02",
+ "z_dim": 730,
+ "z_activation": "linear",
+ "ref_skip": true
+}
